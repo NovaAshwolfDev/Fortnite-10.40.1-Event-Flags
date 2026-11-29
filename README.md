@@ -39,7 +39,7 @@
     <strong>Documented Runtime Options</strong>
   </a>
   <br>
-  <a href="./docs/Responses">
+  <a href="./docs/responses">
     <strong>Archived Responses</strong>
   </a>
 </p>
