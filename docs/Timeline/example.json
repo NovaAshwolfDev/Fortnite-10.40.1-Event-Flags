@@ -1,0 +1,14 @@
+[
+    { "eventType": "NN0", "activeSince": "2019-01-01T00:00:00.000Z", "activeUntil": "2026-10-28T23:30:00.000Z" },
+    { "eventType": "NN1", "activeSince": "2019-01-01T00:00:00.000Z", "activeUntil": "2026-10-28T23:30:00.000Z" },
+    { "eventType": "RKT_Final", "activeSince": "2019-01-01T00:00:00.000Z", "activeUntil": "2026-10-28T23:30:00.000Z" },
+    { "eventType": "RKT_WRHS_Final", "activeSince": "2019-01-01T00:00:00.000Z", "activeUntil": "2026-10-28T23:30:00.000Z" },
+    { "eventType": "VLB_RKT_07", "activeSince": "2019-01-01T00:00:00.000Z", "activeUntil": "2026-10-28T23:30:00.000Z" },
+    { "eventType": "EventFlag.Mayday", "activeSince": "2019-01-01T00:00:00.000Z", "activeUntil": "2026-10-28T23:30:00.000Z" },
+    { "eventType": "EventFlag.Season10.Phase2", "activeSince": "2019-01-01T00:00:00.000Z", "activeUntil": "2026-10-28T23:30:00.000Z" },
+    { "eventType": "EventFlag.Season10.Phase3", "activeSince": "2019-01-01T00:00:00.000Z", "activeUntil": "2026-10-28T23:30:00.000Z" },
+    { "eventType": "kevin_says_hello", "activeSince": "2026-10-28T23:30:00.000Z", "activeUntil": "9999-01-01T00:00:00.000Z" },
+    { "eventType": "survey_stw_ray_switch", "activeSince": "2026-10-28T23:30:00.000Z", "activeUntil": "9999-01-01T00:00:00.000Z" },
+    { "eventType": "survey_br_nick_001", "activeSince": "2026-10-28T23:19:00.000Z", "activeUntil": "9999-01-01T00:00:00.000Z" },
+    { "eventType": "EventFlag.LobbySeason10_1", "activeSince": "2026-10-28T23:30:00.000Z", "activeUntil": "9999-01-01T00:00:00.000Z" }
+]
