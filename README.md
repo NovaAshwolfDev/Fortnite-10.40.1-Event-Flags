@@ -28,6 +28,8 @@
 
 ---
 
+<h3 align="center">Event Flag Documentation</h3>
+
 <p align="center">
   <a href="https://github.com/NovaAshwolfDev/Fortnite-10.40-Flags/tree/main/docs/Timeline">
     <strong>Documented Flags</strong>
