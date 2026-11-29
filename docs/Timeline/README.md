@@ -1,4 +1,4 @@
-# Fortnite 10.40.1 - The End: Flags
+# Fortnite 10.40.1 - The End: Event Flags
 - `NN0` - `NN1`: Used for the countdown in game at Dusty Depot on top of the Rocket.
 - `RKT_Final`: Fairly self-explanatory. This enables the final stage for the Rocket at Dusty Depot.
 - `RKT_WRHS_Final`: Enables the Rocket alarm sounds when the event countdown ends.
