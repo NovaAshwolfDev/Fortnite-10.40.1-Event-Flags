@@ -9,3 +9,27 @@
   Documentation of the event flags used during
   Fortnite Season X's The End (NightNight) event.
 </p>
+
+<p align="center">
+  <strong>
+    This repository does not contain a build of Fortnite 10.40.1.
+    You will need to source the game build separately.
+  </strong>
+</p>
+
+---
+
+<h3 align="center">Build Information</h3>
+
+<p align="center">
+  <strong>Version:</strong> 10.40.1<br>
+  <strong>Changelist:</strong> 9380822<br>
+</p>
+
+---
+
+<p align="center">
+  <a href="https://github.com/NovaAshwolfDev/Fortnite-10.40-Flags/tree/main/docs/Timeline">
+    <strong>Documented Flags</strong>
+  </a>
+</p>
