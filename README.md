@@ -28,10 +28,13 @@
 
 ---
 
-<h3 align="center">Event Flag Documentation</h3>
+<h3 align="center">Documentation</h3>
 
 <p align="center">
   <a href="./docs/Timeline">
     <strong>Documented Flags</strong>
+  </a>
+  <a href="./docs/RuntimeOptions">
+    <strong>Documented Runtime Options</strong>
   </a>
 </p>
