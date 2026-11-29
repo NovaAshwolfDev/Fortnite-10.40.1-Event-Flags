@@ -38,4 +38,8 @@
   <a href="./docs/RuntimeOptions">
     <strong>Documented Runtime Options</strong>
   </a>
+  <br>
+  <a href="./docs/Responses">
+    <strong>Archived Responses</strong>
+  </a>
 </p>
